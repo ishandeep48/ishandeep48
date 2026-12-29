@@ -3,7 +3,7 @@
 # Ishan Deep
 
 <a href="https://github.com/ishandeep48">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full-stack+and+backend+developer;FastAPI+%2F+Node+%2F+WebRTC+%2F+Socket.IO;Local+LLM+inference+and+quantization;Turning+p50+latency+into+real+numbers" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full-stack+and+backend+developer;FastAPI+%2F+Node+%2F+WebRTC+%2F+Socket.IO;Local+LLM+inference" alt="Typing SVG" />
 </a>
 
 **CS undergrad @ Bennett University** · backend & full-stack builder · AI and systems enthusiast
