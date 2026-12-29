@@ -61,7 +61,7 @@ Full-stack app that scores resumes against an ATS model and returns an ATS score
 
 **Cloud, Linux & DevOps**
 
-![DevOps](https://skillicons.dev/icons?i=docker,linux,nginx,aws,git,github&theme=dark)
+![DevOps](https://skillicons.dev/icons?i=docker,linux,aws,github&theme=dark)
 
 **Tools**
 
