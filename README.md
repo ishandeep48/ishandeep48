@@ -83,7 +83,10 @@ Full-stack app that scores resumes against an ATS model and returns an ATS score
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=ishandeep48&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishandeep48/ishandeep48/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ishandeep48/ishandeep48/output/github-contribution-grid-snake.svg">
+</picture>
 
 </div>
 
